@@ -1,5 +1,7 @@
+import type { Photo } from '@/types/image'
+
 export interface CulturalAspect {
   title: string
-  icon: string
   description: string
+  image: Photo
 }

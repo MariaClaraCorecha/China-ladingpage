@@ -15,9 +15,9 @@ export function Culture({ id }: CultureProps) {
       description="Festivais, artes e filosofias que continuam vivos no dia a dia dos chineses."
     >
       <CardGrid>
-        {CULTURAL_ASPECTS.map(({ title, icon, description }) => (
+        {CULTURAL_ASPECTS.map(({ title, description, image }) => (
           <li key={title}>
-            <Card title={title} icon={icon}>
+            <Card title={title} image={image}>
               <p>{description}</p>
             </Card>
           </li>
