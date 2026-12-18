@@ -8,7 +8,20 @@
 
 .item {
   position: relative;
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 20px;
+  align-items: start;
   padding-bottom: 36px;
+}
+
+.image {
+  width: 140px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  background: var(--color-border);
 }
 
 .item:last-child {
@@ -41,4 +54,16 @@
 .highlight {
   max-width: 680px;
   color: var(--color-muted);
+}
+
+@media (max-width: 560px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .image {
+    width: 100%;
+    max-width: 320px;
+  }
 }
