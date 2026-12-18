@@ -65,7 +65,8 @@ export const HISTORICAL_PERIODS: readonly HistoricalPeriod[] = [
   {
     name: 'República Popular da China',
     period: '1949 – hoje',
-    highlight: 'Fundada por Mao Zedong. A partir de 1978, as reformas de Deng Xiaoping abrem a economia.',
+    highlight:
+      'Em 1º de outubro de 1949, Mao Zedong proclama a fundação da República Popular da China na Praça da Paz Celestial, em Pequim. A partir de 1978, as reformas de Deng Xiaoping abrem a economia.',
     image: { ...IMAGES.history.prc, alt: 'Portão Tiananmen, em Pequim' },
   },
 ]
