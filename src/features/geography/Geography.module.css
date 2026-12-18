@@ -1,0 +1,7 @@
+.note {
+  margin-top: 40px;
+  padding: 20px 24px;
+  border-radius: var(--radius);
+  background: #f6ecdf;
+  color: var(--color-muted);
+}

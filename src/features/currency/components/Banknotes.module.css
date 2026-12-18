@@ -1,0 +1,40 @@
+.wrapper {
+  margin-top: 48px;
+}
+
+.title {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.note {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 140px;
+  height: 72px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--color-accent), #f4a259);
+  color: var(--color-primary-dark);
+  box-shadow: var(--shadow);
+}
+
+.value {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

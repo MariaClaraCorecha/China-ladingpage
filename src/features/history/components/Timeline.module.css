@@ -1,0 +1,44 @@
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 32px;
+  list-style: none;
+  border-left: 3px solid var(--color-border);
+}
+
+.item {
+  position: relative;
+  padding-bottom: 36px;
+}
+
+.item:last-child {
+  padding-bottom: 0;
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  left: -42px;
+  top: 4px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid var(--color-bg);
+}
+
+.period {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.name {
+  font-size: 1.3rem;
+  margin: 4px 0 6px;
+}
+
+.highlight {
+  max-width: 680px;
+  color: var(--color-muted);
+}
