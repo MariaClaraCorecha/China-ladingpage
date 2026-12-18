@@ -5,6 +5,7 @@ import { Currency } from '@/features/currency'
 import { Food } from '@/features/food'
 import { Geography } from '@/features/geography'
 import { History } from '@/features/history'
+import { Music } from '@/features/music'
 
 export interface SectionConfig {
   id: string
@@ -23,4 +24,5 @@ export const SECTIONS: readonly SectionConfig[] = [
   { id: 'comidas', label: 'Comidas', component: Food },
   { id: 'clima', label: 'Clima', component: Climate },
   { id: 'dinheiro', label: 'Dinheiro', component: Currency },
+  { id: 'quiz', label: 'Quiz', component: Music },
 ]
