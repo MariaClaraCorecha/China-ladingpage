@@ -1,9 +1,11 @@
+import type { Photo } from '@/types/image'
+
 export interface ClimateZone {
   region: string
   type: string
-  icon: string
   example: string
   description: string
+  image: Photo
 }
 
 export interface TravelSeason {

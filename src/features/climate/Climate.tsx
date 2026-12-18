@@ -15,9 +15,9 @@ export function Climate({ id }: ClimateProps) {
       description="Com dimensões continentais, a China reúne climas muito diferentes, fortemente influenciados pelas monções."
     >
       <CardGrid>
-        {CLIMATE_ZONES.map(({ region, type, icon, example, description }) => (
+        {CLIMATE_ZONES.map(({ region, type, example, description, image }) => (
           <li key={region}>
-            <Card title={region} icon={icon} subtitle={`${type} · ex.: ${example}`}>
+            <Card title={region} image={image} subtitle={`${type} · ex.: ${example}`}>
               <p>{description}</p>
             </Card>
           </li>
