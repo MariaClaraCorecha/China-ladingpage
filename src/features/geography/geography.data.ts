@@ -1,3 +1,4 @@
+import { IMAGES } from '@/assets/images'
 import type { Stat } from '@/components/ui'
 import type { GeographicRegion } from './geography.types'
 
@@ -13,34 +14,35 @@ export const GEOGRAPHY_STATS: readonly Stat[] = [
 export const GEOGRAPHIC_REGIONS: readonly GeographicRegion[] = [
   {
     name: 'Planalto Tibetano',
-    icon: '🏔️',
     description:
       'O "teto do mundo", com altitude média acima de 4.000 m. Ali nascem o Yangtzé, o Rio Amarelo e o Mekong.',
+    image: { ...IMAGES.geography.tibet, alt: 'Montanhas e planícies áridas do Planalto Tibetano' },
   },
   {
     name: 'Desertos do Noroeste',
-    icon: '🏜️',
     description: 'Os desertos de Gobi e Taklamakan dominam Xinjiang e a Mongólia Interior, cortados pela antiga Rota da Seda.',
+    image: { ...IMAGES.geography.desert, alt: 'Dunas de areia do deserto de Taklamakan' },
   },
   {
-    name: 'Planície do Norte',
-    icon: '🌾',
-    description: 'Formada pelos sedimentos do Rio Amarelo, é o berço da civilização chinesa e grande região agrícola.',
+    name: 'Rio Amarelo',
+    description:
+      'O "rio-mãe" da China carrega tanto sedimento que formou a Planície do Norte, berço da civilização chinesa e grande região agrícola.',
+    image: { ...IMAGES.geography.yellowRiver, alt: 'Águas barrentas da Cachoeira de Hukou, no Rio Amarelo' },
   },
   {
     name: 'Bacia de Sichuan',
-    icon: '🐼',
     description: 'Região fértil cercada por montanhas, lar dos pandas-gigantes e de uma culinária famosa pela pimenta.',
+    image: { ...IMAGES.geography.sichuan, alt: 'Panda-gigante caminhando em um recinto em Chengdu' },
   },
   {
     name: 'Sul cárstico',
-    icon: '⛰️',
     description: 'Paisagens de montanhas de calcário em Guilin e Yunnan, retratadas em pinturas tradicionais.',
+    image: { ...IMAGES.geography.karst, alt: 'Montanhas de calcário às margens do Rio Li, em Yangshuo' },
   },
   {
     name: 'Litoral leste',
-    icon: '🌊',
     description: 'Cerca de 14.000 km de costa continental, onde ficam metrópoles como Xangai, Shenzhen e Hong Kong.',
+    image: { ...IMAGES.geography.coast, alt: 'Arranha-céus de Pudong, em Xangai, vistos do rio Huangpu' },
   },
 ]
 

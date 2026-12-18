@@ -17,9 +17,9 @@ export function Geography({ id }: GeographyProps) {
       <StatGrid stats={GEOGRAPHY_STATS} />
 
       <CardGrid minItemWidth={300}>
-        {GEOGRAPHIC_REGIONS.map(({ name, icon, description }) => (
+        {GEOGRAPHIC_REGIONS.map(({ name, description, image }) => (
           <li key={name}>
-            <Card title={name} icon={icon}>
+            <Card title={name} image={image}>
               <p>{description}</p>
             </Card>
           </li>

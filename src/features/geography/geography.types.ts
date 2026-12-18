@@ -1,5 +1,7 @@
+import type { Photo } from '@/types/image'
+
 export interface GeographicRegion {
   name: string
-  icon: string
   description: string
+  image: Photo
 }
