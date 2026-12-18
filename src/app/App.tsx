@@ -1,5 +1,6 @@
 import { Footer, Header } from '@/components/layout'
 import { SECTIONS } from '@/config/sections'
+import { ImageCredits } from '@/features/credits'
 import { Hero } from '@/features/hero'
 
 const HERO_ID = 'inicio'
@@ -16,7 +17,9 @@ export function App() {
           <SectionComponent key={id} id={id} />
         ))}
       </main>
-      <Footer />
+      <Footer>
+        <ImageCredits />
+      </Footer>
     </>
   )
 }
