@@ -1,0 +1,20 @@
+.figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.caption {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
