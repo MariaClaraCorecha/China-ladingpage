@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react'
+import { IMAGES } from '@/assets/images'
 import styles from './Hero.module.css'
 
 interface HeroProps {
@@ -5,9 +7,11 @@ interface HeroProps {
   ctaTarget: string
 }
 
+const backgroundStyle = { '--hero-image': `url(${IMAGES.hero.greatWall.src})` } as CSSProperties
+
 export function Hero({ id, ctaTarget }: HeroProps) {
   return (
-    <section id={id} className={styles.hero}>
+    <section id={id} className={styles.hero} style={backgroundStyle}>
       <div className={styles.content}>
         <span className={styles.chars} aria-hidden="true">
           中国

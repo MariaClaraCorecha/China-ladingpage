@@ -6,8 +6,9 @@
   text-align: center;
   color: #fff;
   background:
-    radial-gradient(circle at 20% 20%, rgb(255 209 102 / 0.25), transparent 40%),
-    linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    linear-gradient(135deg, rgb(200 16 46 / 0.72) 0%, rgb(43 33 24 / 0.55) 100%),
+    var(--hero-image) center / cover no-repeat,
+    var(--color-primary-dark);
 }
 
 .content {
