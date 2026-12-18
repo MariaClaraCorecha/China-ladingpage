@@ -1,0 +1,45 @@
+.card {
+  max-width: 820px;
+  padding: 32px;
+  border: 1px solid rgb(255 255 255 / 0.15);
+  border-radius: var(--radius);
+  background: rgb(255 255 255 / 0.06);
+}
+
+.reward {
+  margin-top: 28px;
+  animation: reveal 0.4s ease;
+}
+
+.surprise {
+  margin-bottom: 16px;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.context {
+  margin-top: 16px;
+  font-size: 0.9rem;
+  color: rgb(255 255 255 / 0.75);
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (max-width: 560px) {
+  .card {
+    padding: 24px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reward {
+    animation: none;
+  }
+}
