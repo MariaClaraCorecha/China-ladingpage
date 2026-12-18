@@ -1,4 +1,6 @@
+export * from './Button'
 export * from './Card'
 export * from './CardGrid'
+export * from './Figure'
 export * from './Section'
 export * from './StatGrid'
